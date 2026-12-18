@@ -1,3 +1,3 @@
 # Pigment board assets
 
-Images used on Pigment boards (mastheads). Images only; no client data.
+Images used on Pigment boards (mastheads, dividers). Images only; no client data.
